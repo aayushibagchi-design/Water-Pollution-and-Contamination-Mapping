@@ -1,0 +1,4 @@
+image,timestamp,water_pixels,contaminated_pixels,coverage_percent,severity
+lake_2024-01_clean.jpg,2026-12-04T13:06:55,181785,10361,5.7,Low
+lake_2024-04_moderate.jpg,2026-12-04T13:06:55,181691,21773,11.98,Moderate
+lake_2024-07_severe.jpg,2026-12-04T13:06:55,181175,71883,39.68,Severe
